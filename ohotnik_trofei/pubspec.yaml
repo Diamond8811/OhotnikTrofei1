@@ -1,0 +1,46 @@
+name: ohotnik_trofei
+description: "A new Flutter project."
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.9.2 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  
+  # UI & Navigation
+  cupertino_icons: ^1.0.8
+  
+  # Supabase
+  supabase_flutter: ^2.2.0
+  
+  # Карты
+  flutter_map: ^6.1.1
+  latlong2: ^0.9.0
+  geolocator: ^11.0.1
+  location: ^5.0.0
+  
+  # Диалоги и уведомления
+  permission_handler: ^11.3.0
+  
+  # Работа с изображениями
+  image_picker: ^1.1.2
+  cached_network_image: ^3.3.0
+  
+  # Формы и даты
+  intl: ^0.19.0
+  
+  # Вспомогательные
+  uuid: ^4.4.0
+  path_provider: ^2.1.3
+  url_launcher: ^6.2.3
+  
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.1
+
+flutter:
+  uses-material-design: true
